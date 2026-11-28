@@ -1,7 +1,7 @@
 {
-  "Orchestra": "0.10.0",
+  "Orchestra": "0.11.0",
   "Components": [
-    { "Name": "StellarEngine-Core", "Area": "", "Version": "0.10.0", "Commit": "9ca16930ff6844fb1364821280204fae1bcdac47", "Repository": "https://github.com/QuantumDevTeam/StellarEngine-Core.git" },
-    { "Name": "Stellar.FileSystem", "Area": "modules", "Version": "0.9.0", "Commit": "d69db2a94b6910d33534b5dd990460d2856d681d", "Repository": "https://github.com/QuantumDevTeam/Stellar.FileSystem.git" }
+    { "Name": "StellarEngine-Core", "Area": "", "Version": "0.11.0", "Commit": "390c897a25bed9b294ca524c712e632605b66cd6", "Repository": "https://github.com/QuantumDevTeam/StellarEngine-Core.git" },
+    { "Name": "Stellar.FileSystem", "Area": "modules", "Version": "0.11.0", "Commit": "a978342b8b23213732ffec030785062877d0d547", "Repository": "https://github.com/QuantumDevTeam/Stellar.FileSystem.git" }
   ]
 }
