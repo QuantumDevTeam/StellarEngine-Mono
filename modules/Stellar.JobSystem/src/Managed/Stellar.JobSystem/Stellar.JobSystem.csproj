@@ -1,0 +1,8 @@
+<Project Sdk="Stellar.Sdk">
+    <!--
+        A module project needs nothing else: Stellar.Sdk takes the kind of project, the version, the description and
+        the dependencies from Stellar.JobSystem.stellar.module, and references Stellar.Kernel, Stellar.Core and the
+        wrapper of the native part. Anything set here wins over it. Every property: Docs/Reference/Sdk.Properties.md
+        of the installation. The settings of the module (Stellar.JobSystem.stellar.project) are baked into it.
+    -->
+</Project>

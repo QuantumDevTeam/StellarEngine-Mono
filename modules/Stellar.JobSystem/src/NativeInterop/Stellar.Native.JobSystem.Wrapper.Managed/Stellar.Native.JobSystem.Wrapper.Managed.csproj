@@ -1,0 +1,19 @@
+<Project Sdk="Stellar.Sdk">
+    <!--
+        The portable wrapper of Stellar.Native.JobSystem: classes over the P/Invoke exports of Stellar.Native.JobSystem.Wrapper.PInvoke.
+        Stellar.Native.JobSystem.Wrapper.Cli exposes exactly the same classes over the C++ ones, and Stellar.Sdk gives
+        Stellar.JobSystem one of the two, the way it picks the wrapper of the native core ($(StellarNativeWrapper)).
+        Code never names a wrapper, only the classes.
+    -->
+    <PropertyGroup>
+        <StellarSdkUsage>EngineCoreModule</StellarSdkUsage>
+        <RootNamespace>Stellar.JobSystem</RootNamespace>
+        <!-- the exports are called through pointers (Native/Exports.cs) -->
+        <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+        <!-- it travels inside the package of Stellar.JobSystem -->
+        <IsPackable>false</IsPackable>
+    </PropertyGroup>
+    <ItemGroup>
+        <InternalsVisibleTo Include="Stellar.JobSystem.Tests"/>
+    </ItemGroup>
+</Project>

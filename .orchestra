@@ -1,7 +1,9 @@
 {
-  "Orchestra": "0.11.0",
+  "Orchestra": "0.12.0",
   "Components": [
-    { "Name": "StellarEngine-Core", "Area": "", "Version": "0.11.0", "Commit": "390c897a25bed9b294ca524c712e632605b66cd6", "Repository": "https://github.com/QuantumDevTeam/StellarEngine-Core.git" },
-    { "Name": "Stellar.FileSystem", "Area": "modules", "Version": "0.11.0", "Commit": "a978342b8b23213732ffec030785062877d0d547", "Repository": "https://github.com/QuantumDevTeam/Stellar.FileSystem.git" }
+    { "Name": "StellarEngine-Core", "Area": "", "Version": "0.12.0", "Commit": "69cd451344ae5c0058be9d08662716dbe8d7ffd1", "Repository": "https://github.com/QuantumDevTeam/StellarEngine-Core.git" },
+    { "Name": "Stellar.FileSystem", "Area": "modules", "Version": "0.11.1", "Commit": "0bdda6c0d60b24db4cbb48a60611c8e964d7e6fb", "Repository": "https://github.com/QuantumDevTeam/Stellar.FileSystem.git" },
+    { "Name": "Stellar.JobSystem", "Area": "modules", "Version": "0.11.0", "Commit": "579e13b5d8e07e89a82cae9d443f86a2d5cbd019", "Repository": "https://github.com/QuantumDevTeam/Stellar.JobSystem.git" },
+    { "Name": "Stellar.LoggingSystem", "Area": "modules", "Version": "0.11.1", "Commit": "9efa48628798635c4bca189ff48d34069375737b", "Repository": "https://github.com/QuantumDevTeam/Stellar.LoggingSystem.git" }
   ]
 }

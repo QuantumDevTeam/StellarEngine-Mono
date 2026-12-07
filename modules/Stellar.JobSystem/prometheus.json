@@ -1,0 +1,15 @@
+{
+  "format": "prometheus-repo/1",
+  "project": "stellar-jobsystem",
+  "title": "Stellar.JobSystem",
+  "version": {
+    "file": "Stellar.JobSystem.stellar.module",
+    "regex": "\"Version\"\\s*:\\s*\"([^\"]+)\""
+  },
+  "docs": [
+    {
+      "path": "Docs"
+    }
+  ],
+  "static": "docfx.json"
+}
